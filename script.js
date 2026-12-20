@@ -4,7 +4,7 @@
 const DEFAULT_CENTER = [11.1107, 125.0164]; // Tanauan, Leyte
 const DEFAULT_ZOOM = 13;
 
-const GEOJSON_URL = "https://raw.githubusercontent.com/rylyzr/GROUP-10-ICT-FINAL-PROJECT/refs/heads/main/tanauan_data_final_with_capacity_notes.geojson.txt";
+const GEOJSON_URL = "https://raw.githubusercontent.com/rylyzr/GROUP-10-ICT-FINAL-PROJECT/refs/heads/main/tanauan%20leyte%20data.geojson";
 
 const map = L.map("map", {
   center: DEFAULT_CENTER,
